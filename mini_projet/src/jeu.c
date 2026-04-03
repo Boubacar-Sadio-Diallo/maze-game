@@ -133,7 +133,7 @@ void jouer(Labyrinthe *lab) {
         while (scanf(" %c", &dir) != 1) {
         printf("position invalide\n");
         while (getchar() != '\n');
-    }
+        }
         
 
         if (dir == 'x') {
